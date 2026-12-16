@@ -2,36 +2,51 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#29452f">
-<title>Mi carta a los Reyes Magos ✨</title>
+<meta name="theme-color" content="#f5f0e5">
+<title>La carta de Vera ✨</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--green:#29452f;--sage:#78866b;--cream:#f7f3e9;--paper:#fffdf7;--gold:#bd9653;--ink:#283329}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}
-header{padding:76px 22px 84px;background:var(--green);color:var(--paper);text-align:center}
-.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:#e7d4ae}
-h1,h2{font-family:"Playfair Display",serif;font-weight:600}h1{font-size:clamp(2.7rem,8vw,5.1rem);line-height:1.06;margin:18px auto;max-width:760px}
-header p{max-width:540px;margin:auto;color:#e5e9df}.moon{font-size:2rem;color:#e5c98d}
-main{max-width:1000px;margin:auto;padding:54px 22px 80px}.intro{text-align:center;max-width:680px;margin:0 auto 42px}
-h2{font-size:2rem;color:var(--green)}.gift-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.gift,.wish{background:var(--paper);border:1px solid #e8dfcb;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px #34402b0d}
-.gift-art{height:220px;display:grid;place-items:center;background:linear-gradient(135deg,#e9e4d4,#f8f4e9);font-size:5rem}
-.gift-copy{padding:24px}.tag{color:#92703c;text-transform:uppercase;letter-spacing:.15em;font-size:.68rem;font-weight:700}
-.gift h3{font:600 1.35rem "Playfair Display",serif;color:var(--green);margin:8px 0}
-.wish{margin-top:24px;padding:26px 30px;text-align:center}.wish p{margin:0 auto;max-width:700px}
-footer{text-align:center;color:#77796e;padding:22px;font-size:.85rem}
-@media(max-width:650px){.gift-grid{grid-template-columns:1fr}header{padding:60px 20px}}
+:root{--green:#536b50;--deep:#354b38;--cream:#f5f0e5;--paper:#fffdf8;--gold:#bd995d;--ink:#45483e;--muted:#77776c}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+.hero{max-width:850px;margin:34px auto 0;padding:24px 24px 40px;text-align:center}
+.kicker{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1,h2,h3{font-family:"Playfair Display",serif;color:var(--deep);font-weight:600}
+h1{font-size:clamp(2.2rem,7vw,3.8rem);line-height:1.1;margin:12px 0}
+.intro{max-width:660px;margin:0 auto;font-size:1.06rem}
+.star{color:var(--gold);font-size:1.4rem;letter-spacing:.4em}
+main{max-width:1050px;margin:0 auto;padding:10px 22px 65px}
+.section-title{text-align:center;margin:26px 0 24px}.section-title h2{font-size:2rem;margin:5px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid #e5dcc9;border-radius:15px;overflow:hidden;display:grid;grid-template-columns:125px 1fr;min-height:170px;box-shadow:0 8px 24px #51462b0b}
+.art{display:grid;place-items:center;background:linear-gradient(145deg,#e9e4d5,#f7f2e7);font-size:3.6rem;min-height:170px}
+.copy{padding:18px 18px 16px;align-self:center}.number{font-size:.68rem;letter-spacing:.15em;color:var(--gold);font-weight:700}
+h3{font-size:1.22rem;line-height:1.2;margin:5px 0 8px}.copy p{font-size:.91rem;color:var(--muted);margin:0}
+.note{max-width:760px;margin:32px auto 0;text-align:center;background:#e9e7d9;border-radius:15px;padding:22px 26px}
+.signoff{text-align:center;margin:34px auto 0;color:var(--deep)}.signoff strong{font:italic 1.8rem "Playfair Display",serif}
+footer{text-align:center;color:#898678;font-size:.8rem;padding:0 20px 30px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.card{grid-template-columns:112px 1fr}.hero{margin-top:12px;padding-top:20px}}
+@media(max-width:390px){.card{grid-template-columns:90px 1fr}.art{font-size:2.8rem}.copy{padding:14px}.copy p{font-size:.85rem}}
 </style></head>
 <body>
-<header><div class="moon">✧ ✨ ✧</div><div class="eyebrow">Una carta especial</div><h1>Queridos Reyes Magos</h1><p>Este año he preparado una pequeña lista de deseos con mucha ilusión. Gracias por llenar de magia estas fechas.</p></header>
+<header class="hero">
+<div class="star">✦ ✧ ✦</div><div class="kicker">Una carta llena de ilusión</div>
+<h1>Queridos Reyes Magos y Papá Noel:</h1>
+<p class="intro">Este año he crecido mucho y me encanta jugar, moverme, construir y hacer música.<br><br>Os dejo algunas ideas de cosas que me harían ilusión:</p>
+</header>
 <main>
-<section class="intro"><h2>Mis deseos para este año</h2><p>Si puede ser, me haría muchísima ilusión encontrar alguno de estos regalitos bajo el árbol. ❤️</p></section>
-<section class="gift-grid">
-<article class="gift"><div class="gift-art">💧</div><div class="gift-copy"><div class="tag">Un mimo práctico</div><h3>Ducha bucal Panasonic EW-DJ4B</h3><p>Una ducha bucal portátil y recargable para cuidar mi sonrisa y completar mi rutina diaria.</p></div></article>
-<article class="gift"><div class="gift-art">🪴</div><div class="gift-copy"><div class="tag">Un toque bonito</div><h3>Trío Mini Ollas «Los Lovers» de Pepin</h3><p>Tres mini macetitas decorativas para dar un toque alegre y especial a cualquier rincón.</p></div></article>
+<div class="section-title"><div class="kicker">Mi lista de deseos</div><h2>Un poquito de magia para jugar ✨</h2></div>
+<section class="grid">
+<article class="card"><div class="art">🛴</div><div class="copy"><div class="number">01 · PARA SALIR DE PASEO</div><h3>Globber GO•UP Active Ecologic</h3><p>Color Coconut (también puede ser verde).</p></div></article>
+<article class="card"><div class="art">🧲</div><div class="copy"><div class="number">02 · PARA CONSTRUIR</div><h3>IMANIX Classic</h3><p>Valdría el set de 60 o el de 30 piezas.</p></div></article>
+<article class="card"><div class="art">🥁</div><div class="copy"><div class="number">03 · PARA HACER MÚSICA</div><h3>Baby Tambú · 8 pulgadas</h3><p>Summer Lavender · violeta.</p></div></article>
+<article class="card"><div class="art">🧩</div><div class="copy"><div class="number">04 · PARA DESCUBRIR</div><h3>Blue · My First 7 · Londji</h3><p>Puzzle reversible y progresivo.</p></div></article>
+<article class="card"><div class="art">🍦</div><div class="copy"><div class="number">05 · PARA JUGAR EN EL BAÑO</div><h3>Toomies · Taller de helados</h3><p>Juguete de baño para hacer helados.</p></div></article>
+<article class="card"><div class="art">🎨</div><div class="copy"><div class="number">06 · PARA PINTAR</div><h3>Honeysticks · Finger Paint</h3><p>Pintura de dedos no tóxica · 6 colores.</p></div></article>
+<article class="card"><div class="art">🚗</div><div class="copy"><div class="number">07 · PARA MOVERME</div><h3>Coche teledirigido para bebés</h3><p>No tiene que ser este modelo en concreto.</p></div></article>
 </section>
-<section class="wish"><div class="tag">Un ratito para mí</div><h2>Y, si os apetece…</h2><p>También me encantaría disfrutar de una hidratación facial o de un masaje relajante. A veces, el mejor regalo es regalarse un momento de cuidado y desconexión.</p></section>
-<section class="wish"><h2>Con cariño y mucha ilusión</h2><p>Gracias, Melchor, Gaspar y Baltasar, por vuestra magia y por hacer que cada año siga teniendo un poquito de ilusión. ✨</p><p><strong>Vera</strong></p></section>
-</main><footer>Hecha con ilusión para la noche más mágica del año ✨</footer>
+<div class="note"><p>¡Muchas gracias y un beso enorme!</p><div class="star">✧ ✦ ✧</div></div>
+<div class="signoff"><strong>Vera</strong></div>
+</main>
+<footer>Con muchísimo cariño, para los Reyes Magos y Papá Noel.</footer>
 </body></html>
